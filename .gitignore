@@ -1,0 +1,33 @@
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+*.spec
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+docs/demo.gif
+
+# Secrets and local configuration
+.env
+.env.*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

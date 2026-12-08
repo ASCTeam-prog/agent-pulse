@@ -1,0 +1,257 @@
+Screen {
+    background: $background;
+    color: $text;
+}
+
+#topbar {
+    height: 1;
+    background: $panel;
+}
+
+#brand {
+    width: auto;
+    height: 1;
+    padding: 0 1;
+    color: $accent;
+}
+
+#crumb {
+    width: 1fr;
+    height: 1;
+    padding: 0 1;
+    color: $text-muted;
+    overflow: hidden;
+}
+
+#mode {
+    width: auto;
+    height: 1;
+    padding: 0 2;
+    color: $text;
+}
+
+.mode-demo {
+    background: $warning;
+    color: #1c1300;
+}
+
+.mode-live {
+    background: $success;
+    color: #03140a;
+}
+
+.mode-empty {
+    background: $surface-lighten-2;
+    color: $text-muted;
+}
+
+#notice {
+    height: auto;
+    padding: 0 1;
+    background: $panel;
+    color: $warning;
+}
+
+#body {
+    height: 1fr;
+}
+
+.pane {
+    background: $surface;
+    border: round $surface-lighten-3;
+    padding: 0 1;
+}
+
+#sessions-pane {
+    width: 30%;
+    margin: 1 0 1 1;
+}
+
+#timeline-pane {
+    width: 1fr;
+    margin: 1 0 1 1;
+}
+
+#telemetry-pane {
+    width: 32%;
+    margin: 1;
+}
+
+#sessions-list {
+    height: 1fr;
+    background: transparent;
+    padding: 0;
+}
+
+#sessions-list > ListItem {
+    height: auto;
+    padding: 0 1;
+    margin-bottom: 1;
+    background: $panel;
+    border-left: wide $primary 40%;
+}
+
+#sessions-list > ListItem.-highlight {
+    background: $primary 25%;
+    border-left: wide $primary;
+}
+
+#sessions-list > ListItem.-highlight Static.session-card {
+    color: $text;
+}
+
+.session-card {
+    width: 1fr;
+    height: auto;
+}
+
+#sessions-empty {
+    height: 1fr;
+    padding: 1;
+    color: $text-muted;
+}
+
+#timeline-summary {
+    height: 1;
+    padding: 0;
+    color: $text-muted;
+}
+
+#timeline {
+    height: 1fr;
+    background: transparent;
+    padding: 0;
+}
+
+#timeline-empty {
+    height: 1fr;
+    padding: 1 2;
+    color: $text-muted;
+}
+
+#telemetry-scroll {
+    height: 1fr;
+    scrollbar-size-vertical: 1;
+}
+
+#telemetry-body {
+    width: 1fr;
+    padding: 0;
+}
+
+#hints {
+    height: 1;
+    padding: 0 1;
+    background: $panel;
+    color: $text-muted;
+    overflow: hidden;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ---------------------------------------------------------------- modals */
+
+BodyScreen, RollbackScreen {
+    align: center middle;
+    background: $background 75%;
+}
+
+.modal-dialog {
+    background: $surface;
+    border: round $accent;
+    padding: 1 2;
+}
+
+#detail-dialog,
+#diff-dialog,
+#step-dialog {
+    width: 92%;
+    height: 88%;
+}
+
+#rollback-dialog {
+    width: 86%;
+    height: 84%;
+    border: round $warning;
+}
+
+.modal-title {
+    width: 1fr;
+    height: auto;
+    margin-bottom: 1;
+    color: $accent;
+}
+
+#rollback-dialog .modal-title {
+    color: $warning;
+}
+
+.modal-subtitle {
+    width: 1fr;
+    height: auto;
+    margin-bottom: 1;
+    color: $text-muted;
+}
+
+.modal-scroll {
+    height: 1fr;
+    scrollbar-size-vertical: 1;
+}
+
+.modal-body {
+    width: 1fr;
+    padding: 0;
+}
+
+.modal-hints {
+    width: 1fr;
+    height: auto;
+    margin-top: 1;
+    color: $text-muted;
+}
+
+#rollback-summary {
+    width: 1fr;
+    height: auto;
+    margin-bottom: 1;
+}
+
+#rollback-files {
+    height: 1fr;
+    background: transparent;
+    scrollbar-size-vertical: 1;
+}
+
+#rollback-reason {
+    width: 1fr;
+    height: auto;
+    margin: 1 0;
+    color: $warning;
+}
+
+#rollback-blocked {
+    width: 1fr;
+    height: auto;
+    margin-top: 1;
+}
+
+#rollback-error {
+    width: 1fr;
+    height: auto;
+    margin-top: 1;
+    color: $error;
+}
+
+#rollback-buttons {
+    width: 1fr;
+    height: auto;
+    margin-top: 1;
+    align: right middle;
+}
+
+#rollback-buttons Button {
+    width: auto;
+    margin-left: 1;
+}
