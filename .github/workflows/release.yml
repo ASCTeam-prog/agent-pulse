@@ -73,7 +73,7 @@ jobs:
           - os: ubuntu-22.04
             artifact: agent-pulse-linux-x86_64
             built: dist/agent-pulse
-          - os: macos-14
+          - os: macos-latest
             artifact: agent-pulse-macos-arm64
             built: dist/agent-pulse
           - os: windows-latest
